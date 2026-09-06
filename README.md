@@ -11,10 +11,7 @@
     <b>I build things that turn ideas into something real.</b>
   </p>
 
-  <p>
-    <code>React</code> · <code>Next.js</code> · <code>TypeScript</code> · <code>JavaScript</code> · <code>REST APIs</code> · <code>UI/UX</code> · <code>Applied AI</code>
-  </p>
-
+  
   <p>
     <a href="https://kashyapchaudhari.vercel.app/"><b>🌐 Portfolio</b></a> &nbsp;·&nbsp;
     <a href="https://github.com/Kashyap-Chaudhari"><b>💼 GitHub</b></a> &nbsp;·&nbsp;
